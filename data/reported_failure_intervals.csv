@@ -1,0 +1,5 @@
+event,reported_start,reported_end,failure,severity,source_note
+Event 1,2020-04-18 00:00:00,2020-04-18 23:59:00,Air leak,High stress,Company-reported interval; not an exact failure-onset timestamp.
+Event 2,2020-05-29 23:30:00,2020-05-30 06:00:00,Air leak,High stress,The report column mentions maintenance on 30 Apr at 12:00; source chronology is unusual and is preserved as written.
+Event 3,2020-06-05 10:00:00,2020-06-07 14:30:00,Air leak,High stress,The report column mentions maintenance on 8 Jun at 16:00.
+Event 4,2020-07-15 14:30:00,2020-07-15 19:00:00,Air leak,High stress,The report column mentions maintenance on 16 Jul at 00:00.

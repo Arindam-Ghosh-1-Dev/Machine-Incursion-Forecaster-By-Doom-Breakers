@@ -1,0 +1,9 @@
+{
+  "feature_frequency": "hourly",
+  "warning_horizon_hours": 48,
+  "reported_event_count": 4,
+  "training_hours": 4416,
+  "features": 102,
+  "warning": "Experimental research prototype. Four broad reported events only. In-sample metrics are not evidence of future predictive performance.",
+  "label_caveat": "Reported intervals are maintenance/failure annotations, not verified physical failure onset."
+}
