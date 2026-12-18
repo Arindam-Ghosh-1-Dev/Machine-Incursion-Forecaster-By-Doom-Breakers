@@ -11,3 +11,4 @@ REPORT_DIR.mkdir(exist_ok=True)
 ANALOGUE = ["Motor_current", "Oil_temperature", "TP2", "TP3", "H1", "DV_pressure"]
 DIGITAL = ["COMP", "DV_eletric", "Towers", "LPS", "Pressure_switch"]
 SENSORS = ANALOGUE + DIGITAL
+#end of the code
