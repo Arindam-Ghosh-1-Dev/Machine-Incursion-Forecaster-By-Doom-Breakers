@@ -4,7 +4,6 @@ import numpy as np
 import pandas as pd
 from config import MODEL_DIR, DEMO_PATH, SENSORS
 from incursion.features import load_sensor_csv, hourly_features
-
 class ReplayEngine:
     def __init__(self):
         self._models_cache = None
